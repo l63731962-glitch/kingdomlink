@@ -1,0 +1,2 @@
+cd "C:\Users\HomePC\Desktop\air_neomap\A.I.R.-NEOMAP"
+fly deploy
